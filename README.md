@@ -10,10 +10,6 @@ Real-time hand tracking and finger counting using [MediaPipe](https://google.git
 - On-screen display of hand label and finger count
 - Landmark index overlay for debugging
 
-## Demo
-
-![demo placeholder](demo.gif)
-
 ## Requirements
 
 - Python 3.8+
@@ -22,7 +18,7 @@ Real-time hand tracking and finger counting using [MediaPipe](https://google.git
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/hand-tracking-finger-counter.git
+git clone https://github.com/qaz457/hand-tracking-finger-counter.git
 cd hand-tracking-finger-counter
 pip install -r requirements.txt
 ```
